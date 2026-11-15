@@ -20,6 +20,7 @@ Below you will find a curated suite of hands-on security and infrastructure labs
 | **Azure Active Directory Lab (IaC & Vulnerability Management)** | [Azure-Lab-AD-Terraform](https://github.com/garenigho/Azure-Lab-ad-terraform) | Azure IaC, Terraform, Active Directory DS, Tenable Nessus Essentials, Credentialed Auditing, CVSS v3 Triage, Protocol Hardening (SMBv1, TLS 1.0/1.1), Post-Remediation Verification |
 | **NTFS File Server Lab** | [NTFS File Server](https://github.com/garenigho/NFTS-File-Server-Lab.git) | Deploy Active Directory with Terraform, Create OUs and security groups, Configure NTFS permissions, Create and secure SMB shares,Deploy infrastructure with Terraform, Store secrets in Azure Key Vault, Automate with az vm run-command |
 | **Azure RBAC Access Control Lab** | [RBAC Access Control](https://github.com/garenigho/Azure-RBAC-Access-Control.git) | Scope role assignments to a single resource, Use Terraform data sources to reference existing infrastructure, Test role enforcement with the Azure CLI, Look up Azure AD Object IDs, Produce a structured validation report |
+| **Azure RBAC Access Control Lab** | [RBAC Access Control](https://github.com/garenigho/Azure-RBAC-Access-Control.git) | Azure Policy for automatic enrollment,Compliance validation with structured export,Assessment vs. patching, Modular Terraform,Maintenance windows |
 
 
 ---
