@@ -13,7 +13,7 @@ Welcome to my technical portfolio. I'm a Computer Science graduate with a backgr
  
 My foundation was built as a Service Desk and Endpoint Tech Consultant — hardware deployments, ticket resolution, and Active Directory account lifecycle management (password resets, unlocks, disabling accounts). I'm currently self-studying cloud security and identity architecture, with hands-on labs in Microsoft Entra ID (formerly Azure AD), IAM, SIEM engineering, and infrastructure-as-code. I'm drawn to managing systems, infrastructure, and identities over traditional software development.
  
-🎯 **Currently targeting:** System Administrator, Cloud Engineer, IAM Analyst, Splunk Analyst
+🎯 **Currently targeting:** System Administrator, Cloud Admin, Cloud Engineer, IAM Analyst, Splunk Analyst
  
 📜 **Certifications in progress:** AZ-900, AZ-104
  
